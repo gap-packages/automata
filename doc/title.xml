@@ -1,15 +1,3 @@
-<?xml version="1.0" encoding="UTF-8"?>
-
-<!DOCTYPE Book SYSTEM "gapdoc.dtd"
-[<!ENTITY automata "<Alt Not='Text'><URL
-Text='Automata'>https://gap-packages.github.io/automata/</URL></Alt><Alt Only='Text'><Package>Automata</Package></Alt>">]
->
-
-<?LaTeX ExtraPreamble="\usepackage{graphicx}"?>
-<!-- Documentation to the Automata package. -->
-
-<Book Name="Automata"> 
-
 <TitlePage>
   <Title>
     &automata;
@@ -118,30 +106,3 @@ email addresses to this effect.
   </Colophon>
   
 </TitlePage>
-
-<TableOfContents/>
-
-<Body>
-
-<#Include SYSTEM "introduction.xml">
-<#Include SYSTEM "automata.xml">
-<#Include SYSTEM "rational.xml">
-<#Include SYSTEM "aut-vs-rat.xml">
-<#Include SYSTEM "aut-func.xml">
-<#Include SYSTEM "finitelang.xml">
-
-</Body>
-
-<#Include SYSTEM "graphs.xml">
-<#Include SYSTEM "drawing.xml">
-<#Include SYSTEM "foldings.xml">
-
-
-
-<Bibliography Databases="AutMan" />
-
-<TheIndex/>
-
-</Book>
-
-<!-- ==================================================================== -->
