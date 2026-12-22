@@ -45,7 +45,7 @@ Persons := [
     IsAuthor      := true,
     IsMaintainer  := false,
     Email         := "steve.linton@st-andrews.ac.uk",
-    WWWHome       := "http://www-groups.dcs.st-and.ac.uk/~sal/",
+    WWWHome       := "https://www.st-andrews.ac.uk/computer-science/people/sl4/",
     PostalAddress := Concatenation(
                        "School of Computer Science\n",
                        "University of St Andrews\n",

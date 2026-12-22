@@ -30,7 +30,7 @@
 ##  /* so long as proper acknowledgement is given (author and source).   */  
 ##  /* Programmer: Frank Ruskey, 1995.                                   */
 ##  /* The latest version of this program may be found at the site       */
-##  /* http://sue.uvic.ca/~cos/inf/perm/PermInfo.html                    */
+##  /* https://combos.org/perm                    */
 ##  /*===================================================================*/
 ##  
 ##
