@@ -442,7 +442,7 @@ gap> IsInverseAutomaton(x);
 true
 ]]></Example>
 
-Frequently an inverse automaton is thought as if the inverse edges (labeled by formal inverses of the letters of the alphabet) were present, although they are usually not explicited. They can be made explicit using the function <C>AddInverseEdgesToInverseAutomaton</C>
+Frequently an inverse automaton is thought of as if the inverse edges (labeled by formal inverses of the letters of the alphabet) were present, although they are usually not made explicit. They can be made explicit using the function <C>AddInverseEdgesToInverseAutomaton</C>
 </Description> </ManSection>
 
 <ManSection>
@@ -513,7 +513,7 @@ Initial state:   [ 1 ]
 Accepting state: [ 4 ]
 ]]></Example>
 
-The state added is a <Emph>sink state</Emph> i.e. it is a state <M>q</M> which is not initial nor accepting and for all letter <M>a</M> in the alphabet of the automaton, <M>q</M> is the result of the action of <M>a</M>  in <M>q</M>. (Notice that reading 
+The state added is a <Emph>sink state</Emph> i.e. it is a state <M>q</M> which is not initial nor accepting and for all letters <M>a</M> in the alphabet of the automaton, <M>q</M> is the result of the action of <M>a</M>  in <M>q</M>. (Notice that reading 
 a word, one does not go out of a sink state.) 
  </Description> </ManSection>  
 

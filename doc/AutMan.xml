@@ -104,7 +104,7 @@ The first version of this package on automata was prepared by the first author
 who gave it the form of a &GAP; share package.
 In a second version, prepared by the first and third authors,
 many functions have been added and the performance of many of the existing
-ones has been improved. Further important improvements, specially concerning performance,
+ones has been improved. Further important improvements, especially concerning performance,
 have been achieved when the second author joined the group.
 
 The first author is particularly grateful to Max Horn whose help made the release of Versions 1.14 and 1.15 a lot easier. 

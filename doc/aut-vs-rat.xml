@@ -62,7 +62,7 @@ Accepting states: [ 1, 3 ]
 <Func Name="RatExpToAutomaton" Arg="R"/>
 <Func Name="RatExpToAut" Arg="R"/>
 <Description>
- Given a rational expression <A>R</A>, these functions, which are synonyms, use <Ref Func="RatExpToNDAut"/>) to compute the equivalent NFA and then returns the equivalent minimal DFA
+ Given a rational expression <A>R</A>, these functions, which are synonyms, use <Ref Func="RatExpToNDAut"/>) to compute the equivalent NFA and then return the equivalent minimal DFA
 <Example>
 gap> r:=RationalExpression("@U(aUb)(aUb)");
 @U(aUb)(aUb)
@@ -143,7 +143,7 @@ true
 <Func Name="AreEquivAut" Arg="A1,A2 "/>
 <Description>
  These functions, which are synonyms, test if the automata or rational expressions <A>A1</A> and <A>A2</A> are equivalent, i.e. represent the same language. 
-This is performed by checking that the corresponding minimal automata are isomorphic. Note hat this cannot happen if the alphabets are different.
+This is performed by checking that the corresponding minimal automata are isomorphic. Note that this cannot happen if the alphabets are different.
 <Example>
 gap> x := Automaton("det",4,"ab",[ [ 0, 1, 3, 4 ], [ 0, 1, 2, 0 ] ],[ 2 ],[ 1, 2, 3, 4 ] );;
 gap> y := Automaton("det",4,"ab",[ [ 1, 3, 4, 0 ], [ 0, 3, 4, 0 ] ],[ 3 ],[ 1, 3, 4 ]);;
@@ -197,7 +197,7 @@ false
       <ManSection>
         <Func Arg="R1, R2" Name="AreDisjointLang" />
         <Description>
-          Tests if the languages represented (through automata or a rational expressions) by
+          Tests if the languages represented (through automata or rational expressions) by
           <A>
             R1
           </A>

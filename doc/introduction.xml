@@ -69,7 +69,7 @@ The development of this work has benefited from the existence of AMoRE <Cite Key
      <P />
 The parts of this package that have not so directly to do with automata or rational expressions are put into appendices in this manual. Some words about these appendices follow.
      <P />
-Using the external program Graphviz <Cite Key="KoutsofiosNorth:2002" /> to graph visualization, one can visualize automata. This very convenient tool presently works easily under LINUX.
+Using the external program Graphviz <Cite Key="KoutsofiosNorth:2002" /> for graph visualization, one can visualize automata. This very convenient tool presently works easily under LINUX.
      <P />
 Given a finitely generated subgroup of the free group it is possible to compute a flower automaton and perform Stallings foldings over it in order to obtain an inverse automaton corresponding to the given subgroup.
      <P />
