@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
 <Chapter><Heading>Some functions involving automata</Heading>
-This chapter describes some functions involving automata. It starts with functions to obtain equivalent automata of other type. Then the minimalization is considered.
+This chapter describes some functions involving automata. It starts with functions to obtain equivalent automata of other types. Then the minimalization is considered.
 
 <Section><Heading>From one type to another</Heading>
 Recall that two automata are said to be equivalent when they recognize the same language.
@@ -10,7 +10,7 @@ Next we have functions which have as input automata of one type and as output eq
 <ManSection> 
 <Func Name="EpsilonToNFA" Arg="A"/>
 <Description>
-<A>A</A> is an automaton with <M>\epsilon</M>-transitions. Returns a NFA
+<A>A</A> is an automaton with <M>\epsilon</M>-transitions. Returns an NFA
 recognizing the same language.
 <Example><![CDATA[
 gap> x := Automaton("epsilon",3,"ab@",[ [ [ 3 ], [ 1 ], [ 1, 2 ] ], [ [ ], [ ], [ 1, 3 ] ], [ [ 1, 3 ], [ 1 ], [ 3 ] ] ],[ 1, 2, 3 ],[ 1, 3 ]);;
@@ -37,7 +37,7 @@ Accepting states: [ 1, 2, 3 ]
 <ManSection> 
 <Func Name="EpsilonToNFASet" Arg="A"/>
 <Description>
-<A>A</A> is an automaton with <M>\epsilon</M>-transitions. Returns a NFA
+<A>A</A> is an automaton with <M>\epsilon</M>-transitions. Returns an NFA
 recognizing the same language. This function differs from <Ref Func="EpsilonToNFA"/>
 in that it is faster for smaller automata, or automata with few
 epsilon transitions, but slower in the really hard cases.
@@ -293,8 +293,8 @@ Accepting states: [ 2, 3 ]
 <Func Name="IntersectionLanguage" Arg="A1,A2"/>
 <Func Name="IntersectionAutomaton" Arg="A1,A2"/>
 <Description>
-Computes an automaton that recognizes the intersection of the languages given (through automata or rational expressions by) <A>A1</A> and <A>A2</A>.
-When the arguments are deterministic automata, is the same as ProductAutomaton, but works for all kinds of automata. Note that the language of the product of two automata is precisely the intersection of the languages of the automata.
+Computes an automaton that recognizes the intersection of the languages given (through automata or rational expressions) by <A>A1</A> and <A>A2</A>.
+When the arguments are deterministic automata, it is the same as ProductAutomaton, but works for all kinds of automata. Note that the language of the product of two automata is precisely the intersection of the languages of the automata.
 <Example><![CDATA[
 gap> x:=RandomAutomaton("det",3,2);;Display(x);
    |  1  2  3
@@ -325,7 +325,7 @@ Accepting state: [ 1 ]
 <ManSection> 
 <Func Name="AutomatonAllPairsPaths" Arg="A"/>
 <Description>
-Given an automaton <A>A</A>, with <C>n</C> states, outputs a <C>n</C> x <C>n</C> matrix P,
+Given an automaton <A>A</A>, with <C>n</C> states, outputs an <C>n</C> x <C>n</C> matrix P,
 such that P[i][j] is the list of simple paths from state i to
 state j in <A>A</A>.
 <Example><![CDATA[

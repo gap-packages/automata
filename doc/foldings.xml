@@ -10,7 +10,7 @@ Inverse automata with a single initial/accepting state are in a one to one corre
 A finitely generated subgroup of a finitely generated free group is given
 through a list whose first element is the number of generators of the 
 free group and the remaining elements are the generators of the subgroup.
-The set of generators of the free group of rank <M>n</M> consists on the <M>n</M> first letters of the set <M>\{a,b,c,d,e,f,g\}</M>. In particular, free groups of rank greater than <M>8</M> must not be considered. A formal inverse of a generator is represented by the corresponding capital letter.
+The set of generators of the free group of rank <M>n</M> consists of the <M>n</M> first letters of the set <M>\{a,b,c,d,e,f,g\}</M>. In particular, free groups of rank greater than <M>8</M> must not be considered. A formal inverse of a generator is represented by the corresponding capital letter.
 <P/>
 A generator of the subgroup may be given through a string of letters or 
 through a list of positive integers as should be clear from the example that follows. 
@@ -103,7 +103,7 @@ Given an inverse automaton with a single initial/accepting state, one can find a
 <ManSection> 
 <Func Name="GeodesicTreeOfInverseAutomaton" Arg="A"/>
 <Description>
-Returns a subautomaton of <A>A</A>whose underlying graph is a geodesic tree of the underlying graph of the inverse automaton <C>A</C>.  
+Returns a subautomaton of <A>A</A> whose underlying graph is a geodesic tree of the underlying graph of the inverse automaton <C>A</C>.  
 <Example><![CDATA[
 gap> A:=Automaton("det",4,2,[ [ 3, 4, 0, 0 ], [ 2, 3, 4, 0 ] ],[ 1 ],[ 1 ]);;
 gap> G := GeodesicTreeOfInverseAutomaton(A);
